@@ -3,18 +3,19 @@ Minecraft Beta 1.7.3 ModLoader single player and server mod that extends the ren
 ## Disclaimer
 This mod was made with Claude Sonnet 5.5.
 
-This mod contains a setting called 'Nether Populate', which when set to 'Seeded' or 'Exact', slightly modifies how terrain generates in the Nether to allow glowstone, mushroom, fire, and lava falls positions to match when you actually generate them. This setting is TURNED OFF BY DEFAULT, and will only apply when you press 'Done & Apply'.
+This mod contains a setting called 'Nether Populate', which when set to 'Seeded' or 'Exact', slightly modifies how terrain generates in the Nether to allow glowstone, mushroom, fire, and lava fall positions to match when you actually generate them. This setting is TURNED OFF BY DEFAULT, and will only apply when you press 'Done & Apply'.
 
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
 ## Installation
 ### Single player:
-**Requires** Risugami's [ModLoader](https://mcarchive.net/mods/modloader?gvsn=b1.7.3) to be installed.
-1. Download "DistantBeta.zip".
-2. Place the "DistantBeta-b1.7.3.jar" inside of the .minecraft\mods\ folder.
-3. From the PATCH folder, choose the "DistantBetaRender.jar" file that matches your setup. If you are not using OptiFine, use the "-Vanilla.jar". If you are using OptiFine, make sure to choose the file that matches your version of OptiFine (only HD_G, and HD_S_G are supported).
-4. Using your launcher of choice, add the patch to Minecraft.jar. Ensure that the patch is loaded AFTER OptiFine, and/or BetaTweaks.
-5. Allocate at least 4GB of RAM to the game.
-6. Done.
+**Requires** Risugami's [ModLoader](https://mcarchive.net/mods/modloader?gvsn=b1.7.3) and [ModLoaderMP](https://mcarchive.net/mods/modloadermp?gvsn=b1.7.3) to be installed.
+1. Both "ModLoader" and "ModLoaderMP 1.7.3 Unofficial v2" must be installed on the client (even if you are not playing on a server).
+2. Download "DistantBeta.zip".
+3. Place the "DistantBeta-b1.7.3.jar" inside of the .minecraft\mods\ folder.
+4. From the PATCH folder, choose the "DistantBetaRender.jar" file that matches your setup. If you are not using OptiFine, use the "-Vanilla.jar". If you are using OptiFine, make sure to choose the file that matches your version of OptiFine (only HD_G, and HD_S_G are supported). NOTE: IF DistantBeta IS DISABLED, YOU MUST DISABLE THE PATCH; the game will not launch without it.
+5. Using your launcher of choice, add the patch to Minecraft.jar. Ensure that the patch is loaded AFTER OptiFine, and/or BetaTweaks.
+6. Allocate at least 4GB of RAM to the game.
+7. Done.
 
 ### Multiplayer:
 NOTE: The mod sends compressed chunk data directly to the client. This may cause lag, especially with more players. You can configure how much data is sent in the config on the server.
@@ -63,6 +64,7 @@ Details->Clear Water: OFF (distant terrain does not support clear water; may lea
 - Compatible with my other mod [HeightsBeta](https://github.com/Asothin/MinecraftHeightsBeta).
 - Compatible with any texture pack except for 128x128 textures and higher.
 - Not tested with mods that add new blocks.
+- Likely not compatible with any shader mod.
 
 ## Attributions
 The OptiFine patch was made with the use of: [OptiFine Jitter Patch](https://www.reddit.com/r/GoldenAgeMinecraft/comments/11y8872/optifine_hd_g_long_distance_jittery_patch_v2/). Due to how jar mods are handled, this mod requires the jitter fix to be packaged together with it as they modify the same class files. The jitter fix has been modified with the use of AI during packaging.

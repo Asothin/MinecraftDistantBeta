@@ -1,11 +1,16 @@
 # Minecraft Distant Beta
 Minecraft Beta 1.7.3 ModLoader single player and server mod that extends the render distance greatly at a lower cost to performance.
+
 ## Disclaimer
 This mod was made with Claude Sonnet 5.5.
 
 This mod contains a setting called 'Nether Populate', which when set to 'Seeded' or 'Exact', slightly modifies how terrain generates in the Nether to allow glowstone, mushroom, fire, and lava fall positions to match when you actually generate them. This setting is TURNED OFF BY DEFAULT, and will only apply when you press 'Done & Apply'. (Does not affect server terrain generation).
 
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
+## Preview
+<img width="2560" height="1369" alt="2026-12-10_19 58 25" src="https://github.com/user-attachments/assets/d3575c75-a82e-4f5e-8768-4f5703926738" />
+<img width="2560" height="1369" alt="2026-12-10_20 00 39" src="https://github.com/user-attachments/assets/086cb903-b83e-49ef-b30f-cbd9b3f789f1" />
+
 ## Installation
 ### Single player:
 If the server does not have the mod, distant terrain still renders. But any changes to builds are only stored in memory for terrain you have visited, and will disappear on the next distant terrain reload.
@@ -54,12 +59,24 @@ You can find 'DistantBetaServer.properties' inside of the config folder on the s
 
 If you are experiencing lag on the server consider reducing the streamChunksPerSecond, or setting distantChunkStreaming to false. Even if distant chunk streaming is disabled the client still saves any build it loads locally. This means any build you load with the mod on will be visible in the distant terrain.
 ## Recommended Game Settings
-Graphics: Fancy (fast graphics may cause visual bugs in the ice and water; use OptiFine if you want to change individual settings).
-Render Distance: Far or Normal (lower distances are supported, but may contain visual artefacts).
+- Graphics: Fancy (fast graphics may cause visual bugs in the ice and water; use OptiFine if you want to change individual settings).
+- Render Distance: Far or Normal (lower distances are supported, but may contain visual artefacts).
 ### OptiFine Settings
-World->Chunk Updates: 5 (more chunk updates per frame, reduces chance of pop in)
-Details->Clear Water: OFF (distant terrain does not support clear water; may lead to water shade to be cached incorrectly)
-
+- World->Chunk Updates: 5 (more chunk updates per frame, reduces chance of pop in)
+- Details->Clear Water: OFF (distant terrain does not support clear water; may lead to water shade to be cached incorrectly)
+## FAQ
+### There are holes in my distant terrain.
+Try cycling your render distance, or turn the mod OFF and ON in the settings. If that doesn't help, you can try removing the DistantBetaCache folder inside of your world to let the generator create a fresh Cache.
+### The terrain is loading very slowly.
+This is normal. The first time you generate distant terrain in an area the mod may take some time to reach the maximum Radius. Previously revealed terrain is stored in the Cache (provided it is enabled), and will load much quicker. For a radius of 128 chunks a wait time of 5 minutes is expected. If you preffer faster load times reducing the Radius is the most effective way to do that (it takes roughly 4-5x less time to generate a radius of 64 compared to 128).
+### My frame rate is very low & the terrain is very jittery
+This usually happens if the mod fails to use the GPU, or GPU Render is set to OFF. The game uses the CPU as a fallback for rendering graphics leading to considerably lower frame rates. You can check if this is the case by opening the log.txt in ".minecraft\config\DistantBeta\logs\\". If the log contains "squeezing on the CPU" the mod is using the CPU; "GPU squeeze enabled", indicates the GPU is working correctly, and the low frame rate is likely a limitation of your PC.
+### A gap keeps popping in between my render distance and the distant terrain when I move to a new chunk
+This usually occurs when the real terrain generator can not keep up with the distant terrain generator. Here are a few things that can help:
+- Lowering the render distance from Far to Normal (or lower).
+- Increasing Boundary Smoothing.
+- Lowering the Radius.
+- Turning off water and ice transparency (if you are only seeing pop-in in the water/ice).
 ## Compatibility
 - Compatible with [OptiFine_HD_G](https://mcarchive.net/mods/optifine?gvsn=b1.7.3), and (RECOMMENDED)[OptiFine_HD_S_G](https://optifine.net/adloadx?f=beta_OptiFine_1.7.3_HD_S_G.zip) for beta 1.7.3.
 - Compatible with BetaTweaks 1.2.2

@@ -1,4 +1,4 @@
-# MinecraftDistantBeta
+# Minecraft Distant Beta
 Minecraft Beta 1.7.3 ModLoader single player and server mod that extends the render distance greatly at a lower cost to performance.
 ## Disclaimer
 This mod was made with Claude Sonnet 5.5.

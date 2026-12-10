@@ -63,7 +63,7 @@ Details->Clear Water: OFF (distant terrain does not support clear water; may lea
 ## Compatibility
 - Compatible with [OptiFine_HD_G](https://mcarchive.net/mods/optifine?gvsn=b1.7.3), and (RECOMMENDED)[OptiFine_HD_S_G](https://optifine.net/adloadx?f=beta_OptiFine_1.7.3_HD_S_G.zip) for beta 1.7.3.
 - Compatible with BetaTweaks 1.2.2
-- Compatible with my other mod [HeightsBeta](https://github.com/Asothin/MinecraftHeightsBeta).
+- Compatible with my other mod that increases build height [HeightsBeta](https://github.com/Asothin/MinecraftHeightsBeta).
 - Compatible with any texture pack except for 128x128 textures and higher.
 - Not tested with mods that add new blocks.
 - Likely not compatible with any shader mod.

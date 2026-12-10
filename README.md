@@ -21,7 +21,7 @@ If the server does not have the mod, distant terrain still renders. But any chan
 2. Download "DistantBeta.zip".
 3. Place the "DistantBeta-b1.7.3.jar" inside of the .minecraft\mods\ folder.
 4. From the PATCH folder, choose the "DistantBetaRender.jar" file that matches your setup. If you are not using OptiFine, use the "-Vanilla.jar". If you are using OptiFine, make sure to choose the file that matches your version of OptiFine (only HD_G, and HD_S_G are supported). NOTE: IF DistantBeta IS DISABLED, YOU MUST DISABLE THE PATCH; the game will not launch without it.
-5. Using your launcher of choice, add the patch to Minecraft.jar. Ensure that the patch is loaded AFTER OptiFine, and/or BetaTweaks.
+5. Using your launcher of choice (MultiMC recommended), add the patch to the Minecraft.jar AFTER OptiFine (and BetaTweaks if you are using it).
 6. Allocate at least 4GB of RAM to the game.
 7. Done.
 

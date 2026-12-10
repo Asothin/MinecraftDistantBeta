@@ -8,7 +8,7 @@ This mod contains a setting called 'Nether Populate', which when set to 'Seeded'
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
 ## Installation
 ### Single player:
-If the server does not have the mod, distant terrain still renders. But any changes to builds are only stored in memory for terrain you have visited, and will disappear after relogging.
+If the server does not have the mod, distant terrain still renders. But any changes to builds are only stored in memory for terrain you have visited, and will disappear on the next distant terrain reload.
 
 **Requires** Risugami's [ModLoader](https://mcarchive.net/mods/modloader?gvsn=b1.7.3) and [ModLoaderMP](https://mcarchive.net/mods/modloadermp?gvsn=b1.7.3) to be installed.
 1. Both "ModLoader" and "ModLoaderMP 1.7.3 Unofficial v2" must be installed on the client (even if you are not playing on a server).
@@ -50,7 +50,7 @@ The mod has an Extreme Distant Terrain toggle, that allows a render distance of 
 ### Disabling the button & keybind functionality
 The button can be disabled, and a keybind functionality can be enabled in the 'DistantBetaGui.properties' file, found in the '.minecraft\config\\' folder.
 ### Server config
-You can find 'DistantBetaServer.properties' inside of the config folder on the server. Inside you can configure if the server should stream distant terrain to players, the maximum distance the server will stream data to, how many chunks of data are sent per second.
+You can find 'DistantBetaServer.properties' inside of the config folder on the server. Inside you can configure if the server should stream distant terrain to players, the maximum distance the server will stream data to, how many chunks of data are sent per second. Note that even if distantChunkStreaming is set to false, your client will still receive and save terrain within the server's view-distance (not your client's render distance; even if your render distance is set to tiny, you will still receive all chunks within the server's view-distance radius). If you don't want to store any terrain data disbale the Cache in your client.
 
 If you are experiencing lag on the server consider reducing the streamChunksPerSecond, or setting distantChunkStreaming to false. Even if distant chunk streaming is disabled the client still saves any build it loads locally. This means any build you load with the mod on will be visible in the distant terrain.
 ## Recommended Game Settings

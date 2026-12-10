@@ -8,6 +8,7 @@ This mod contains a setting called 'Nether Populate', which when set to 'Seeded'
 
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
 ## Preview
+_A preview of terrain generated at a Radius of 128 chunks._
 <img width="2560" height="1369" alt="2026-12-10_19 58 25" src="https://github.com/user-attachments/assets/d3575c75-a82e-4f5e-8768-4f5703926738" />
 <img width="2560" height="1369" alt="2026-12-10_20 00 39" src="https://github.com/user-attachments/assets/086cb903-b83e-49ef-b30f-cbd9b3f789f1" />
 

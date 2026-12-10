@@ -8,6 +8,8 @@ This mod contains a setting called 'Nether Populate', which when set to 'Seeded'
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
 ## Installation
 ### Single player:
+If the server does not have the mod, distant terrain still renders. But any changes to builds are only stored in memory for terrain you have visited, and will disappear after relogging.
+
 **Requires** Risugami's [ModLoader](https://mcarchive.net/mods/modloader?gvsn=b1.7.3) and [ModLoaderMP](https://mcarchive.net/mods/modloadermp?gvsn=b1.7.3) to be installed.
 1. Both "ModLoader" and "ModLoaderMP 1.7.3 Unofficial v2" must be installed on the client (even if you are not playing on a server).
 2. Download "DistantBeta.zip".
@@ -65,6 +67,8 @@ Details->Clear Water: OFF (distant terrain does not support clear water; may lea
 - Compatible with any texture pack except for 128x128 textures and higher.
 - Not tested with mods that add new blocks.
 - Likely not compatible with any shader mod.
-
+## Limitations
+- At far distances glass becomes opaque. This can be mitigated by increasing the High Detail Radius, with Exact Textures enabled.
+- Lava fall locations aren't always exact, as the direction they fall may be affected by which chunk generates first.
 ## Attributions
 The OptiFine patch was made with the use of: [OptiFine Jitter Patch](https://www.reddit.com/r/GoldenAgeMinecraft/comments/11y8872/optifine_hd_g_long_distance_jittery_patch_v2/). Due to how jar mods are handled, this mod requires the jitter fix to be packaged together with it as they modify the same class files. The jitter fix has been modified with the use of AI during packaging.

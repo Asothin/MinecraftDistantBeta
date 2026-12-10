@@ -40,9 +40,9 @@ All settings can be found in-game in the 'Video Settings->Distant Beta' menu; or
 
 Each setting has a hover-over text that displays after a short delay, explaining what each setting does, and its effect on performance.
 
-WARNING: Enabling 'Seeded' or 'Exact' setting in 'Nether Populate' slightly modifies how the Nether terrain is generated. Further information on button hover. 
-
 The mod has an Extreme Distant Terrain toggle, that allows a render distance of up to 256 chunks. This is a very resource intensive setting, which requires up to 8GB of RAM, and can take upwards of 20 minutes to render the entire terrain. It is not recommended for regular play.
+
+**WARNING**: Enabling 'Seeded' or 'Exact' setting in 'Nether Populate' slightly modifies how the Nether terrain is generated. Further information on button hover. 
 
 ### Disabling the button & keybind functionality
 The button can be disabled, and a keybind functionality can be enabled in the 'DistantBetaGui.properties' file, found in the '.minecraft\config\\' folder.

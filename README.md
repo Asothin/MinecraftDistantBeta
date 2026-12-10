@@ -3,7 +3,7 @@ Minecraft Beta 1.7.3 ModLoader single player and server mod that extends the ren
 ## Disclaimer
 This mod was made with Claude Sonnet 5.5.
 
-This mod contains a setting called 'Nether Populate', which when set to 'Seeded' or 'Exact', slightly modifies how terrain generates in the Nether to allow glowstone, mushroom, fire, and lava fall positions to match when you actually generate them. This setting is TURNED OFF BY DEFAULT, and will only apply when you press 'Done & Apply'.
+This mod contains a setting called 'Nether Populate', which when set to 'Seeded' or 'Exact', slightly modifies how terrain generates in the Nether to allow glowstone, mushroom, fire, and lava fall positions to match when you actually generate them. This setting is TURNED OFF BY DEFAULT, and will only apply when you press 'Done & Apply'. (Does not affect server terrain generation).
 
 This mod stores cache files inside of your world in a folder called DistantBetaCache to improve distant terrain load times. The cache from servers running the mod is stored in the '.minecraft\config\DistantBeta\servercache\\'. While the cache files are compressed, this still leads to slightly larger world sizes. The cache can be disabled in the mod's settings, and the folders can be safely deleted at any point.
 ## Installation
@@ -45,7 +45,7 @@ Each setting has a hover-over text that displays after a short delay, explaining
 
 The mod has an Extreme Distant Terrain toggle, that allows a render distance of up to 256 chunks. This is a very resource intensive setting, which requires up to 8GB of RAM, and can take upwards of 20 minutes to render the entire terrain. It is not recommended for regular play.
 
-**WARNING**: Enabling 'Seeded' or 'Exact' setting in 'Nether Populate' slightly modifies how the Nether terrain is generated. Further information on button hover. 
+**WARNING**: Enabling 'Seeded' or 'Exact' setting in 'Nether Populate' slightly modifies how the Nether terrain is generated. Further information on button hover. This setting has no affect on terrain generated on a server regardless of the setting.
 
 ### Disabling the button & keybind functionality
 The button can be disabled, and a keybind functionality can be enabled in the 'DistantBetaGui.properties' file, found in the '.minecraft\config\\' folder.
